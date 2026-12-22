@@ -1,0 +1,167 @@
+{% extends "base.html" %}
+
+{% block title %}{{ koi.title }} ({{ koi.koi_id }}) — {{ cfg.seller_name }}{% endblock %}
+
+{% block meta %}
+<meta property="og:title" content="{{ koi.title }} • {{ koi.formatted_length }} • {{ koi.breeder }}" />
+<meta property="og:description" content="{{ koi.variety }} ({{ koi.age_class or 'Nishikigoi' }}) — {{ koi.notes or cfg.seller_tagline }}" />
+<meta property="og:image" content="{{ koi.primary_photo }}" />
+<meta property="og:type" content="website" />
+{% endblock %}
+
+{% block content %}
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Catalog (錦鯉一覧)</a>
+    <span>/</span>
+    <span>{{ koi.variety }}</span>
+    <span>/</span>
+    <strong>{{ koi.koi_id }}</strong>
+  </nav>
+
+  <div class="detail-layout">
+    <!-- Left: Photo Gallery & Swimming Video -->
+    <div>
+      <div class="gallery-main">
+        <img id="mainPhoto" src="{{ koi.primary_photo }}" alt="{{ koi.title }}" />
+        {% if koi.photos|length > 1 %}
+        <div class="gallery-thumbs">
+          {% for photo in koi.photos %}
+          <button
+            type="button"
+            class="thumb-btn {% if loop.first %}active{% endif %}"
+            data-photo="{{ photo }}"
+            aria-label="View photo {{ loop.index }}"
+          >
+            <img src="{{ photo }}" alt="{{ koi.title }} view {{ loop.index }}" />
+          </button>
+          {% endfor %}
+        </div>
+        {% endif %}
+      </div>
+
+      {% if embed_url %}
+      <div class="video-box">
+        <h3 style="font-family: var(--font-serif); margin: 0 0 0.75rem;">Swimming Video (遊泳動画)</h3>
+        <iframe
+          class="video-frame"
+          src="{{ embed_url }}"
+          title="{{ koi.title }} swimming video"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+      {% elif koi.video_url %}
+      <div class="video-box">
+        <h3 style="font-family: var(--font-serif); margin: 0 0 0.6rem;">Swimming Video (遊泳動画)</h3>
+        <a href="{{ koi.video_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          Watch Video Externally
+        </a>
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- Right: Specs, Growth Log, and Inquiry CTA -->
+    <div>
+      <div class="detail-card">
+        <div class="detail-header">
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;">
+            <span class="status-badge status-{{ koi.status|lower }}" style="position: static;">{{ koi.status }}</span>
+            <span style="font-size: 0.84rem; font-weight: 600; color: var(--sumi-muted);">{{ koi.koi_id }}</span>
+          </div>
+          <h1 class="detail-title">{{ koi.title }}</h1>
+          <div class="detail-price">{{ koi.formatted_price(cfg.currency) }}</div>
+        </div>
+
+        <table class="specs-table">
+          <tbody>
+            <tr>
+              <th>Variety (品種)</th>
+              <td>{{ koi.variety }}</td>
+            </tr>
+            <tr>
+              <th>Breeder (生産者)</th>
+              <td>{{ koi.breeder }}</td>
+            </tr>
+            <tr>
+              <th>Current Length (体長)</th>
+              <td>{{ koi.formatted_length }}</td>
+            </tr>
+            <tr>
+              <th>Age Class (年齢)</th>
+              <td>{{ koi.age_class or "—" }}</td>
+            </tr>
+            <tr>
+              <th>Sex (性別)</th>
+              <td>{{ koi.sex }}</td>
+            </tr>
+            {% if koi.import_batch %}
+            <tr>
+              <th>Import Batch (輸入便)</th>
+              <td>{{ koi.import_batch }}</td>
+            </tr>
+            {% endif %}
+            {% if koi.last_updated %}
+            <tr>
+              <th>Last Measured / Updated</th>
+              <td>{{ koi.last_updated }}</td>
+            </tr>
+            {% endif %}
+          </tbody>
+        </table>
+
+        {% if koi.growth_entries %}
+        <div class="growth-box">
+          <h4>Growth &amp; Measurement Log (成長記録)</h4>
+          <ul class="growth-timeline">
+            {% for entry in koi.growth_entries %}
+            <li>{{ entry }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endif %}
+
+        {% if koi.notes %}
+        <p style="font-size: 0.94rem; color: var(--sumi-muted); margin: 0 0 1.4rem;">
+          {{ koi.notes }}
+        </p>
+        {% endif %}
+
+        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+          <button
+            type="button"
+            class="btn btn-primary"
+            data-wishlist-btn
+            data-koi-id="{{ koi.koi_id }}"
+            data-koi-title="{{ koi.title }}"
+            data-koi-length="{{ koi.formatted_length }}"
+            data-koi-price="{{ koi.formatted_price(cfg.currency) }}"
+            data-koi-photo="{{ koi.primary_photo }}"
+          >
+            <span>+</span>
+            <span data-wishlist-label>Add to Cart</span>
+          </button>
+          <a href="{{ wa_link }}" target="_blank" rel="noopener noreferrer" class="btn btn-sage">
+            Inquire on WhatsApp about {{ koi.koi_id }}
+          </a>
+          <a
+            href="mailto:{{ cfg.contact_email }}?subject=Koi%20Inquiry%3A%20{{ koi.koi_id }}"
+            class="btn btn-outline"
+          >
+            Email {{ cfg.seller_name }} ({{ cfg.contact_email }})
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Fullscreen Image Lightbox -->
+<div id="photoLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged Koi photo">
+  <img id="lightboxImg" src="{{ koi.primary_photo }}" alt="{{ koi.title }}" />
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/detail.js"></script>
+{% endblock %}

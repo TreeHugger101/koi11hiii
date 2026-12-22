@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KRL Aqua — Imported Japanese Koi Catalog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./static/css/styles.css" />
+  <style>
+    @font-face {
+      font-family: "Japan Ramen";
+      src: url("./static/fonts/JAPAN%20RAMEN.otf") format("opentype");
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <img src="./static/images/krl-aqua-logo.png" alt="KRL Aqua Logo" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-title" id="brandTitle">KRL Aqua</span>
+          <span class="brand-sub">日本直輸入・銘鯉図鑑</span>
+        </span>
+      </a>
+      <nav class="header-nav">
+        <a href="./index.html" class="nav-link active">Catalog</a>
+        <button id="openWishlistBtn" type="button" class="wishlist-nav-btn">
+          <span aria-hidden="true">&#128722;</span>
+          <span>Cart</span>
+          <span id="wishlistCount" class="wishlist-count-pill">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="sakura-petals" aria-hidden="true">
+        <span class="petal"></span><span class="petal"></span><span class="petal"></span>
+        <span class="petal"></span><span class="petal"></span><span class="petal"></span>
+        <span class="petal"></span><span class="petal"></span><span class="petal"></span>
+      </div>
+
+      <svg class="sakura-corner" viewBox="0 0 280 220" fill="none" aria-hidden="true">
+        <path d="M270,8 C205,45 150,70 85,130 M180,55 C152,34 130,22 100,16 M135,92 C110,112 75,122 42,118 M220,30 C205,58 196,82 198,108" stroke="#6f5a4b" stroke-width="2.2" stroke-linecap="round"/>
+        <g fill="#f4c7ce" stroke="#d58793" stroke-width="0.8">
+          <circle cx="182" cy="48" r="10"/><circle cx="195" cy="54" r="9"/><circle cx="176" cy="61" r="8"/><circle cx="190" cy="40" r="8"/>
+          <circle cx="102" cy="18" r="9"/><circle cx="89" cy="23" r="8"/><circle cx="98" cy="30" r="7"/>
+          <circle cx="84" cy="126" r="11"/><circle cx="98" cy="133" r="9"/><circle cx="74" cy="135" r="8"/>
+          <circle cx="48" cy="116" r="9"/><circle cx="36" cy="122" r="8"/>
+          <circle cx="198" cy="104" r="9"/><circle cx="209" cy="110" r="8"/><circle cx="191" cy="114" r="7"/>
+          <circle cx="236" cy="26" r="9"/><circle cx="248" cy="32" r="8"/>
+        </g>
+        <g fill="#b83a2d" opacity="0.72">
+          <circle cx="184" cy="52" r="2.3"/><circle cx="96" cy="24" r="2.1"/><circle cx="86" cy="130" r="2.4"/><circle cx="42" cy="119" r="2"/><circle cx="199" cy="109" r="2.1"/><circle cx="242" cy="29" r="2"/>
+        </g>
+      </svg>
+
+      <svg class="sakura-corner-left" viewBox="0 0 220 180" fill="none" aria-hidden="true">
+        <path d="M-10,170 C40,135 85,112 135,70 M55,126 C75,142 102,148 128,144 M88,104 C82,80 86,58 98,40" stroke="#6f5a4b" stroke-width="2" stroke-linecap="round"/>
+        <g fill="#f4c7ce" stroke="#d58793" stroke-width="0.8">
+          <circle cx="132" cy="70" r="10"/><circle cx="144" cy="76" r="8"/><circle cx="125" cy="80" r="8"/>
+          <circle cx="122" cy="144" r="9"/><circle cx="134" cy="149" r="8"/>
+          <circle cx="96" cy="44" r="9"/><circle cx="107" cy="49" r="8"/>
+          <circle cx="45" cy="132" r="9"/><circle cx="56" cy="139" r="8"/>
+        </g>
+        <g fill="#b83a2d" opacity="0.68">
+          <circle cx="134" cy="75" r="2.2"/><circle cx="128" cy="146" r="2"/><circle cx="101" cy="47" r="2"/><circle cx="50" cy="135" r="2"/>
+        </g>
+      </svg>
+
+      <div class="container hero-frame">
+        <div class="hero-content">
+          <div class="hero-eyebrow">新潟県産 &bull; NIIGATA &amp; HIROSHIMA IMPORTS</div>
+          <h1 class="hero-title">Living Jewels of Japan</h1>
+          <p class="hero-subtitle" id="heroTagline">Hand-selected Japanese Koi from Niigata's premier breeders.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+            <a href="#catalog" class="btn btn-primary">Explore Collection</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value" id="statAvailable">—</span>
+              <span class="stat-label">Available Now</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" id="statBreeders">—</span>
+              <span class="stat-label">Master Breeders</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" id="statTotal">—</span>
+              <span class="stat-label">Catalogued Koi</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-painting-card">
+            <img src="./static/images/hero-koi-watercolor.jpg" alt="Antique Japanese watercolor painting of Koi carp swimming among lily pads" />
+            <span class="tategaki-badge" aria-hidden="true">日本直輸入錦鯉</span>
+            <span class="hero-hanko-stamp" aria-hidden="true">特選</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-title-wrap">
+            <span class="jp-sub">銘鯉一覧 &bull; INDIVIDUAL SPECIMENS</span>
+            <h2>Imported Koi Catalog</h2>
+          </div>
+          <div class="results-meta">
+            Showing <strong id="resultsCount">0</strong> of <strong id="totalVisibleCount">0</strong> Koi
+          </div>
+        </div>
+
+        <div class="filter-panel">
+          <div class="filter-grid">
+            <div class="filter-field">
+              <label for="filterSearch">Search ID, Breeder, or Notes</label>
+              <input id="filterSearch" class="filter-input" type="search" placeholder="e.g. KRL-26-001, Sakai, Showa..." />
+            </div>
+            <div class="filter-field">
+              <label for="filterVariety">Variety (品種)</label>
+              <select id="filterVariety" class="filter-select"><option value="">All Varieties</option></select>
+            </div>
+            <div class="filter-field">
+              <label for="filterBreeder">Breeder (生産者)</label>
+              <select id="filterBreeder" class="filter-select"><option value="">All Breeders</option></select>
+            </div>
+            <div class="filter-field">
+              <label for="filterSizeRange">Size (体長)</label>
+              <select id="filterSizeRange" class="filter-select">
+                <option value="">All Sizes</option>
+                <option value="0-35">Under 35 cm</option>
+                <option value="35-50">35 – 50 cm</option>
+                <option value="50-999">50+ cm (Jumbo)</option>
+              </select>
+            </div>
+            <div class="filter-field">
+              <label for="filterPriceRange">Price (₹)</label>
+              <select id="filterPriceRange" class="filter-select">
+                <option value="">All Prices</option>
+                <option value="0-15000">Under ₹15,000</option>
+                <option value="15000-35000">₹15,000 – ₹35,000</option>
+                <option value="35000-9999999">₹35,000+</option>
+              </select>
+            </div>
+            <div class="filter-field">
+              <label for="filterSort">Sort By</label>
+              <select id="filterSort" class="filter-select">
+                <option value="newest">Recently Updated</option>
+                <option value="size_desc">Largest First (cm)</option>
+                <option value="size_asc">Smallest First (cm)</option>
+                <option value="id">Koi ID</option>
+              </select>
+            </div>
+            <div>
+              <button id="clearFiltersBtn" type="button" class="btn btn-outline">Reset</button>
+            </div>
+          </div>
+
+          <div class="filter-footer">
+            <label class="toggle-label">
+              <input id="toggleShowSold" type="checkbox" />
+              Include Sold Koi (完売を表示)
+            </label>
+            <span style="font-size: 0.8rem; color: var(--sumi-light);">
+              Tip: Swipe photos on any card or tap a Koi for full specs &amp; growth log.
+            </span>
+          </div>
+        </div>
+
+        <div id="koiGrid" class="koi-grid"></div>
+        <nav id="paginationBar" class="pagination-bar" aria-label="Catalog pages" style="display: none;"></nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>KRL Aqua</strong> — 錦鯉図鑑 &bull; Imported Japanese Nishikigoi</div>
+      <div><a href="mailto:sales@krlaqua.com" style="text-decoration: underline;">sales@krlaqua.com</a></div>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div id="wishlistBackdrop" class="wishlist-backdrop"></div>
+  <aside id="wishlistDrawer" class="wishlist-drawer" aria-label="Koi Cart">
+    <div class="wishlist-header">
+      <h3>Your Koi Cart (お買い物かご)</h3>
+      <button id="closeWishlistBtn" type="button" class="btn btn-outline" style="padding: 0.35rem 0.65rem;">Close</button>
+    </div>
+    <div id="wishlistItemsContainer" class="wishlist-items"></div>
+    <div class="wishlist-footer">
+      <div id="cartSummaryBox" class="cart-summary" style="display: none;">
+        <div class="cart-summary-row"><span>Selected Koi</span><strong id="cartItemCountText">0</strong></div>
+        <div class="cart-summary-row cart-summary-total"><span>Estimated Total</span><strong id="cartTotalText">₹0</strong></div>
+      </div>
+      <a id="wishlistWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sage">Contact KRL Aqua on WhatsApp</a>
+      <a id="wishlistEmailBtn" href="#" class="btn btn-outline">Email Cart to KRL Aqua</a>
+      <button id="clearWishlistBtn" type="button" class="btn btn-outline" style="font-size: 0.78rem; opacity: 0.8;">Clear Cart</button>
+    </div>
+  </aside>
+
+  <script src="./config.js"></script>
+  <script src="./static/js/data.js"></script>
+  <script src="./static/js/wishlist.js"></script>
+  <script src="./static/js/static-catalog.js"></script>
+</body>
+</html>

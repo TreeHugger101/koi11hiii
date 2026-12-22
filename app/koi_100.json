@@ -1,0 +1,2002 @@
+[
+  {
+    "koi_id": "KRL-26-001",
+    "title": "Kohaku 24cm \u2014 Marudoh",
+    "variety": "Kohaku",
+    "breeder": "Marudoh Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 24,
+    "growth_log": "16 cm (Oct 2026) -> 24 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "9500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-001.svg",
+      "/static/images/koi/tub/koi-002.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kohaku bred by Marudoh Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-08-14"
+  },
+  {
+    "koi_id": "KRL-26-002",
+    "title": "Showa 41cm \u2014 Shinoda",
+    "variety": "Showa",
+    "breeder": "Shinoda Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Nisai",
+    "length_cm": 41,
+    "growth_log": "37 cm (Oct 2026) -> 41 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "38000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-002.svg",
+      "/static/images/koi/tub/koi-003.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Showa bred by Shinoda Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-02-23"
+  },
+  {
+    "koi_id": "KRL-26-003",
+    "title": "Sanke 36cm \u2014 Otsuka",
+    "variety": "Sanke",
+    "breeder": "Otsuka Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 36,
+    "growth_log": "32 cm (Oct 2026) -> 36 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "16500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-003.svg",
+      "/static/images/koi/tub/koi-004.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Sanke bred by Otsuka Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-03-06"
+  },
+  {
+    "koi_id": "KRL-26-004",
+    "title": "Tancho 47cm \u2014 Momotaro",
+    "variety": "Tancho",
+    "breeder": "Momotaro Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Nisai",
+    "length_cm": 47,
+    "growth_log": "43 cm (Oct 2026) -> 47 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "32000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-004.svg",
+      "/static/images/koi/tub/koi-005.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho bred by Momotaro Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-05-12"
+  },
+  {
+    "koi_id": "KRL-26-005",
+    "title": "Tancho Goshiki 50cm \u2014 Momotaro",
+    "variety": "Tancho Goshiki",
+    "breeder": "Momotaro Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Nisai",
+    "length_cm": 50,
+    "growth_log": "46 cm (Oct 2026) -> 50 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "38000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-005.svg",
+      "/static/images/koi/tub/koi-006.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho Goshiki bred by Momotaro Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-05-08"
+  },
+  {
+    "koi_id": "KRL-26-006",
+    "title": "Ki Utsuri 40cm \u2014 Shinoda",
+    "variety": "Ki Utsuri",
+    "breeder": "Shinoda Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 40,
+    "growth_log": "35 cm (Oct 2026) -> 40 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "32000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-006.svg",
+      "/static/images/koi/tub/koi-007.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ki Utsuri bred by Shinoda Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-28"
+  },
+  {
+    "koi_id": "KRL-26-007",
+    "title": "Hi Utsuri 29cm \u2014 Konishi",
+    "variety": "Hi Utsuri",
+    "breeder": "Konishi Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 29,
+    "growth_log": "21 cm (Oct 2026) -> 29 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "8500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-007.svg",
+      "/static/images/koi/tub/koi-008.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Hi Utsuri bred by Konishi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-11-22"
+  },
+  {
+    "koi_id": "KRL-26-008",
+    "title": "Shiro Utsuri 35cm \u2014 Otsuka",
+    "variety": "Shiro Utsuri",
+    "breeder": "Otsuka Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 35,
+    "growth_log": "26 cm (Oct 2026) -> 35 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "28500",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-008.svg",
+      "/static/images/koi/tub/koi-009.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Shiro Utsuri bred by Otsuka Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-25"
+  },
+  {
+    "koi_id": "KRL-26-009",
+    "title": "Yamabuki Ogon 49cm \u2014 Momotaro",
+    "variety": "Yamabuki Ogon",
+    "breeder": "Momotaro Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 49,
+    "growth_log": "41 cm (Oct 2026) -> 49 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "38000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-009.svg",
+      "/static/images/koi/tub/koi-010.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Yamabuki Ogon bred by Momotaro Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-12-03"
+  },
+  {
+    "koi_id": "KRL-26-010",
+    "title": "Platinum Ogon 59cm \u2014 Sakai",
+    "variety": "Platinum Ogon",
+    "breeder": "Sakai Fish Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Sansai",
+    "length_cm": 59,
+    "growth_log": "52 cm (Oct 2026) -> 59 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "115000",
+    "status": "Sold",
+    "photos": [
+      "/static/images/koi/tub/koi-010.svg",
+      "/static/images/koi/tub/koi-011.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Platinum Ogon bred by Sakai Fish Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-02-08"
+  },
+  {
+    "koi_id": "KRL-26-011",
+    "title": "Ginrin Chagoi 29cm \u2014 Marudoh",
+    "variety": "Ginrin Chagoi",
+    "breeder": "Marudoh Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 29,
+    "growth_log": "22 cm (Oct 2026) -> 29 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "7500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-011.svg",
+      "/static/images/koi/tub/koi-012.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ginrin Chagoi bred by Marudoh Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-05-09"
+  },
+  {
+    "koi_id": "KRL-26-012",
+    "title": "Karashigoi 63cm \u2014 Omosako",
+    "variety": "Karashigoi",
+    "breeder": "Omosako Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Sansai",
+    "length_cm": 63,
+    "growth_log": "59 cm (Oct 2026) -> 63 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "85000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-012.svg",
+      "/static/images/koi/tub/koi-013.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Karashigoi bred by Omosako Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-10-15"
+  },
+  {
+    "koi_id": "KRL-26-013",
+    "title": "Shusui 33cm \u2014 Aoki",
+    "variety": "Shusui",
+    "breeder": "Aoki Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 33,
+    "growth_log": "26 cm (Oct 2026) -> 33 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "9500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-013.svg",
+      "/static/images/koi/tub/koi-014.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Shusui bred by Aoki Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-01-03"
+  },
+  {
+    "koi_id": "KRL-26-014",
+    "title": "Asagi 25cm \u2014 Torazo",
+    "variety": "Asagi",
+    "breeder": "Torazo Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 25,
+    "growth_log": "20 cm (Oct 2026) -> 25 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "6500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-014.svg",
+      "/static/images/koi/tub/koi-015.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Asagi bred by Torazo Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-10-06"
+  },
+  {
+    "koi_id": "KRL-26-015",
+    "title": "Kujaku 51cm \u2014 Marusei",
+    "variety": "Kujaku",
+    "breeder": "Marusei Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 51,
+    "growth_log": "42 cm (Oct 2026) -> 51 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "32000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-015.svg",
+      "/static/images/koi/tub/koi-016.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kujaku bred by Marusei Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-04"
+  },
+  {
+    "koi_id": "KRL-26-016",
+    "title": "Goromo 66cm \u2014 Momotaro",
+    "variety": "Goromo",
+    "breeder": "Momotaro Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Sansai",
+    "length_cm": 66,
+    "growth_log": "59 cm (Oct 2026) -> 66 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "115000",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-016.svg",
+      "/static/images/koi/tub/koi-017.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Goromo bred by Momotaro Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-06-03"
+  },
+  {
+    "koi_id": "KRL-26-017",
+    "title": "Ochiba Shigure 31cm \u2014 Shinoda",
+    "variety": "Ochiba Shigure",
+    "breeder": "Shinoda Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 31,
+    "growth_log": "23 cm (Oct 2026) -> 31 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "11000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-017.svg",
+      "/static/images/koi/tub/koi-018.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ochiba Shigure bred by Shinoda Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-03-08"
+  },
+  {
+    "koi_id": "KRL-26-018",
+    "title": "Kumonryu 33cm \u2014 Aoki",
+    "variety": "Kumonryu",
+    "breeder": "Aoki Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 33,
+    "growth_log": "29 cm (Oct 2026) -> 33 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "11000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-018.svg",
+      "/static/images/koi/tub/koi-019.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kumonryu bred by Aoki Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-01-03"
+  },
+  {
+    "koi_id": "KRL-26-019",
+    "title": "Kohaku 26cm \u2014 Konishi",
+    "variety": "Kohaku",
+    "breeder": "Konishi Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 26,
+    "growth_log": "17 cm (Oct 2026) -> 26 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "9500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-019.svg",
+      "/static/images/koi/tub/koi-020.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kohaku bred by Konishi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-11-16"
+  },
+  {
+    "koi_id": "KRL-26-020",
+    "title": "Showa 28cm \u2014 Marusei",
+    "variety": "Showa",
+    "breeder": "Marusei Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 28,
+    "growth_log": "22 cm (Oct 2026) -> 28 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "11000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-020.svg",
+      "/static/images/koi/tub/koi-021.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Showa bred by Marusei Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-11-02"
+  },
+  {
+    "koi_id": "KRL-26-021",
+    "title": "Sanke 23cm \u2014 Sakai",
+    "variety": "Sanke",
+    "breeder": "Sakai Fish Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 23,
+    "growth_log": "18 cm (Oct 2026) -> 23 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "14500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-021.svg",
+      "/static/images/koi/tub/koi-022.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Sanke bred by Sakai Fish Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-03-04"
+  },
+  {
+    "koi_id": "KRL-26-022",
+    "title": "Tancho 24cm \u2014 Momotaro",
+    "variety": "Tancho",
+    "breeder": "Momotaro Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 24,
+    "growth_log": "17 cm (Oct 2026) -> 24 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "11000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-022.svg",
+      "/static/images/koi/tub/koi-023.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho bred by Momotaro Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-05-01"
+  },
+  {
+    "koi_id": "KRL-26-023",
+    "title": "Tancho Goshiki 43cm \u2014 Aoki",
+    "variety": "Tancho Goshiki",
+    "breeder": "Aoki Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Nisai",
+    "length_cm": 43,
+    "growth_log": "35 cm (Oct 2026) -> 43 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "16500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-023.svg",
+      "/static/images/koi/tub/koi-024.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho Goshiki bred by Aoki Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-11-22"
+  },
+  {
+    "koi_id": "KRL-26-024",
+    "title": "Ki Utsuri 23cm \u2014 Otsuka",
+    "variety": "Ki Utsuri",
+    "breeder": "Otsuka Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 23,
+    "growth_log": "19 cm (Oct 2026) -> 23 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "7500",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-024.svg",
+      "/static/images/koi/tub/koi-025.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ki Utsuri bred by Otsuka Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-01-13"
+  },
+  {
+    "koi_id": "KRL-26-025",
+    "title": "Hi Utsuri 42cm \u2014 Marusei",
+    "variety": "Hi Utsuri",
+    "breeder": "Marusei Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 42,
+    "growth_log": "33 cm (Oct 2026) -> 42 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "19500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-025.svg",
+      "/static/images/koi/tub/koi-026.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Hi Utsuri bred by Marusei Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-11-12"
+  },
+  {
+    "koi_id": "KRL-26-026",
+    "title": "Shiro Utsuri 70cm \u2014 Dainichi",
+    "variety": "Shiro Utsuri",
+    "breeder": "Dainichi Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Sansai",
+    "length_cm": 70,
+    "growth_log": "61 cm (Oct 2026) -> 70 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "68000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-026.svg",
+      "/static/images/koi/tub/koi-027.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Shiro Utsuri bred by Dainichi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-08-23"
+  },
+  {
+    "koi_id": "KRL-26-027",
+    "title": "Yamabuki Ogon 62cm \u2014 Marusei",
+    "variety": "Yamabuki Ogon",
+    "breeder": "Marusei Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Sansai",
+    "length_cm": 62,
+    "growth_log": "58 cm (Oct 2026) -> 62 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "Inquire",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-027.svg",
+      "/static/images/koi/tub/koi-028.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Yamabuki Ogon bred by Marusei Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-07-08"
+  },
+  {
+    "koi_id": "KRL-26-028",
+    "title": "Platinum Ogon 71cm \u2014 Otsuka",
+    "variety": "Platinum Ogon",
+    "breeder": "Otsuka Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Sansai",
+    "length_cm": 71,
+    "growth_log": "63 cm (Oct 2026) -> 71 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "Inquire",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-028.svg",
+      "/static/images/koi/tub/koi-029.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Platinum Ogon bred by Otsuka Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-10-24"
+  },
+  {
+    "koi_id": "KRL-26-029",
+    "title": "Ginrin Chagoi 29cm \u2014 Torazo",
+    "variety": "Ginrin Chagoi",
+    "breeder": "Torazo Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 29,
+    "growth_log": "21 cm (Oct 2026) -> 29 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "12500",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-029.svg",
+      "/static/images/koi/tub/koi-030.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ginrin Chagoi bred by Torazo Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-01-14"
+  },
+  {
+    "koi_id": "KRL-26-030",
+    "title": "Karashigoi 33cm \u2014 Sakai",
+    "variety": "Karashigoi",
+    "breeder": "Sakai Fish Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 33,
+    "growth_log": "29 cm (Oct 2026) -> 33 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "8500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-030.svg",
+      "/static/images/koi/tub/koi-031.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Karashigoi bred by Sakai Fish Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-06-23"
+  },
+  {
+    "koi_id": "KRL-26-031",
+    "title": "Shusui 36cm \u2014 Omosako",
+    "variety": "Shusui",
+    "breeder": "Omosako Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 36,
+    "growth_log": "29 cm (Oct 2026) -> 36 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "19500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-031.svg",
+      "/static/images/koi/tub/koi-032.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Shusui bred by Omosako Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-03-06"
+  },
+  {
+    "koi_id": "KRL-26-032",
+    "title": "Asagi 37cm \u2014 Isa",
+    "variety": "Asagi",
+    "breeder": "Isa Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 37,
+    "growth_log": "30 cm (Oct 2026) -> 37 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "24000",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-032.svg",
+      "/static/images/koi/tub/koi-033.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Asagi bred by Isa Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-03-19"
+  },
+  {
+    "koi_id": "KRL-26-033",
+    "title": "Kujaku 43cm \u2014 Omosako",
+    "variety": "Kujaku",
+    "breeder": "Omosako Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Nisai",
+    "length_cm": 43,
+    "growth_log": "36 cm (Oct 2026) -> 43 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "16500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-033.svg",
+      "/static/images/koi/tub/koi-034.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kujaku bred by Omosako Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-09"
+  },
+  {
+    "koi_id": "KRL-26-034",
+    "title": "Goromo 24cm \u2014 Otsuka",
+    "variety": "Goromo",
+    "breeder": "Otsuka Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 24,
+    "growth_log": "16 cm (Oct 2026) -> 24 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "12500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-034.svg",
+      "/static/images/koi/tub/koi-035.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Goromo bred by Otsuka Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-06-28"
+  },
+  {
+    "koi_id": "KRL-26-035",
+    "title": "Ochiba Shigure 60cm \u2014 Sakai",
+    "variety": "Ochiba Shigure",
+    "breeder": "Sakai Fish Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Yonsai+",
+    "length_cm": 60,
+    "growth_log": "56 cm (Oct 2026) -> 60 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "85000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-035.svg",
+      "/static/images/koi/tub/koi-036.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ochiba Shigure bred by Sakai Fish Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-13"
+  },
+  {
+    "koi_id": "KRL-26-036",
+    "title": "Kumonryu 33cm \u2014 Isa",
+    "variety": "Kumonryu",
+    "breeder": "Isa Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 33,
+    "growth_log": "26 cm (Oct 2026) -> 33 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "6500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-036.svg",
+      "/static/images/koi/tub/koi-037.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kumonryu bred by Isa Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-07-14"
+  },
+  {
+    "koi_id": "KRL-26-037",
+    "title": "Kohaku 38cm \u2014 Marudoh",
+    "variety": "Kohaku",
+    "breeder": "Marudoh Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Nisai",
+    "length_cm": 38,
+    "growth_log": "30 cm (Oct 2026) -> 38 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "24000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-037.svg",
+      "/static/images/koi/tub/koi-038.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kohaku bred by Marudoh Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-10-20"
+  },
+  {
+    "koi_id": "KRL-26-038",
+    "title": "Showa 23cm \u2014 Torazo",
+    "variety": "Showa",
+    "breeder": "Torazo Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 23,
+    "growth_log": "16 cm (Oct 2026) -> 23 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "7500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-038.svg",
+      "/static/images/koi/tub/koi-039.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Showa bred by Torazo Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-10-03"
+  },
+  {
+    "koi_id": "KRL-26-039",
+    "title": "Sanke 21cm \u2014 Sakai",
+    "variety": "Sanke",
+    "breeder": "Sakai Fish Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 21,
+    "growth_log": "16 cm (Oct 2026) -> 21 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "14500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-039.svg",
+      "/static/images/koi/tub/koi-040.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Sanke bred by Sakai Fish Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-13"
+  },
+  {
+    "koi_id": "KRL-26-040",
+    "title": "Tancho 28cm \u2014 Shinoda",
+    "variety": "Tancho",
+    "breeder": "Shinoda Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 28,
+    "growth_log": "21 cm (Oct 2026) -> 28 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "8500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-040.svg",
+      "/static/images/koi/tub/koi-041.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho bred by Shinoda Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-11-10"
+  },
+  {
+    "koi_id": "KRL-26-041",
+    "title": "Tancho Goshiki 33cm \u2014 Marusei",
+    "variety": "Tancho Goshiki",
+    "breeder": "Marusei Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 33,
+    "growth_log": "26 cm (Oct 2026) -> 33 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "7500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-041.svg",
+      "/static/images/koi/tub/koi-042.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho Goshiki bred by Marusei Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-05-10"
+  },
+  {
+    "koi_id": "KRL-26-042",
+    "title": "Ki Utsuri 72cm \u2014 Aoki",
+    "variety": "Ki Utsuri",
+    "breeder": "Aoki Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Yonsai+",
+    "length_cm": 72,
+    "growth_log": "65 cm (Oct 2026) -> 72 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "54000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-042.svg",
+      "/static/images/koi/tub/koi-043.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ki Utsuri bred by Aoki Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-08-08"
+  },
+  {
+    "koi_id": "KRL-26-043",
+    "title": "Hi Utsuri 42cm \u2014 Aoki",
+    "variety": "Hi Utsuri",
+    "breeder": "Aoki Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 42,
+    "growth_log": "36 cm (Oct 2026) -> 42 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "32000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-043.svg",
+      "/static/images/koi/tub/koi-044.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Hi Utsuri bred by Aoki Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-12-24"
+  },
+  {
+    "koi_id": "KRL-26-044",
+    "title": "Shiro Utsuri 27cm \u2014 Marusei",
+    "variety": "Shiro Utsuri",
+    "breeder": "Marusei Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 27,
+    "growth_log": "19 cm (Oct 2026) -> 27 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "8500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-044.svg",
+      "/static/images/koi/tub/koi-045.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Shiro Utsuri bred by Marusei Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-19"
+  },
+  {
+    "koi_id": "KRL-26-045",
+    "title": "Yamabuki Ogon 28cm \u2014 Torazo",
+    "variety": "Yamabuki Ogon",
+    "breeder": "Torazo Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 28,
+    "growth_log": "23 cm (Oct 2026) -> 28 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "11000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-045.svg",
+      "/static/images/koi/tub/koi-046.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Yamabuki Ogon bred by Torazo Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-22"
+  },
+  {
+    "koi_id": "KRL-26-046",
+    "title": "Platinum Ogon 62cm \u2014 Torazo",
+    "variety": "Platinum Ogon",
+    "breeder": "Torazo Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Sansai",
+    "length_cm": 62,
+    "growth_log": "55 cm (Oct 2026) -> 62 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "85000",
+    "status": "Sold",
+    "photos": [
+      "/static/images/koi/tub/koi-046.svg",
+      "/static/images/koi/tub/koi-047.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Platinum Ogon bred by Torazo Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-04-11"
+  },
+  {
+    "koi_id": "KRL-26-047",
+    "title": "Ginrin Chagoi 24cm \u2014 Sakai",
+    "variety": "Ginrin Chagoi",
+    "breeder": "Sakai Fish Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 24,
+    "growth_log": "19 cm (Oct 2026) -> 24 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "8500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-047.svg",
+      "/static/images/koi/tub/koi-048.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ginrin Chagoi bred by Sakai Fish Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-10-05"
+  },
+  {
+    "koi_id": "KRL-26-048",
+    "title": "Karashigoi 74cm \u2014 Momotaro",
+    "variety": "Karashigoi",
+    "breeder": "Momotaro Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Yonsai+",
+    "length_cm": 74,
+    "growth_log": "70 cm (Oct 2026) -> 74 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "Inquire",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-048.svg",
+      "/static/images/koi/tub/koi-049.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Karashigoi bred by Momotaro Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-08-18"
+  },
+  {
+    "koi_id": "KRL-26-049",
+    "title": "Shusui 51cm \u2014 Konishi",
+    "variety": "Shusui",
+    "breeder": "Konishi Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Nisai",
+    "length_cm": 51,
+    "growth_log": "44 cm (Oct 2026) -> 51 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "38000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-049.svg",
+      "/static/images/koi/tub/koi-050.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Shusui bred by Konishi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-07-14"
+  },
+  {
+    "koi_id": "KRL-26-050",
+    "title": "Asagi 36cm \u2014 Marusei",
+    "variety": "Asagi",
+    "breeder": "Marusei Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 36,
+    "growth_log": "30 cm (Oct 2026) -> 36 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "24000",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-050.svg",
+      "/static/images/koi/tub/koi-051.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Asagi bred by Marusei Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-28"
+  },
+  {
+    "koi_id": "KRL-26-051",
+    "title": "Kujaku 24cm \u2014 Marudoh",
+    "variety": "Kujaku",
+    "breeder": "Marudoh Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 24,
+    "growth_log": "20 cm (Oct 2026) -> 24 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "12500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-051.svg",
+      "/static/images/koi/tub/koi-052.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kujaku bred by Marudoh Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-10-01"
+  },
+  {
+    "koi_id": "KRL-26-052",
+    "title": "Goromo 24cm \u2014 Dainichi",
+    "variety": "Goromo",
+    "breeder": "Dainichi Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 24,
+    "growth_log": "20 cm (Oct 2026) -> 24 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "14500",
+    "status": "Quarantine",
+    "photos": [
+      "/static/images/koi/tub/koi-052.svg",
+      "/static/images/koi/tub/koi-053.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Goromo bred by Dainichi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-06-23"
+  },
+  {
+    "koi_id": "KRL-26-053",
+    "title": "Ochiba Shigure 66cm \u2014 Aoki",
+    "variety": "Ochiba Shigure",
+    "breeder": "Aoki Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Sansai",
+    "length_cm": 66,
+    "growth_log": "61 cm (Oct 2026) -> 66 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "Inquire",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-053.svg",
+      "/static/images/koi/tub/koi-054.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ochiba Shigure bred by Aoki Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-07-20"
+  },
+  {
+    "koi_id": "KRL-26-054",
+    "title": "Kumonryu 35cm \u2014 Omosako",
+    "variety": "Kumonryu",
+    "breeder": "Omosako Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 35,
+    "growth_log": "29 cm (Oct 2026) -> 35 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "24000",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-054.svg",
+      "/static/images/koi/tub/koi-055.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kumonryu bred by Omosako Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-05-15"
+  },
+  {
+    "koi_id": "KRL-26-055",
+    "title": "Kohaku 44cm \u2014 Aoki",
+    "variety": "Kohaku",
+    "breeder": "Aoki Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Nisai",
+    "length_cm": 44,
+    "growth_log": "35 cm (Oct 2026) -> 44 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "32000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-055.svg",
+      "/static/images/koi/tub/koi-056.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kohaku bred by Aoki Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-05-15"
+  },
+  {
+    "koi_id": "KRL-26-056",
+    "title": "Showa 60cm \u2014 Sakai",
+    "variety": "Showa",
+    "breeder": "Sakai Fish Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Sansai",
+    "length_cm": 60,
+    "growth_log": "56 cm (Oct 2026) -> 60 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "54000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-056.svg",
+      "/static/images/koi/tub/koi-057.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Showa bred by Sakai Fish Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-04-24"
+  },
+  {
+    "koi_id": "KRL-26-057",
+    "title": "Sanke 63cm \u2014 Omosako",
+    "variety": "Sanke",
+    "breeder": "Omosako Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Yonsai+",
+    "length_cm": 63,
+    "growth_log": "56 cm (Oct 2026) -> 63 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "85000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-057.svg",
+      "/static/images/koi/tub/koi-058.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Sanke bred by Omosako Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-10-01"
+  },
+  {
+    "koi_id": "KRL-26-058",
+    "title": "Tancho 22cm \u2014 Aoki",
+    "variety": "Tancho",
+    "breeder": "Aoki Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 22,
+    "growth_log": "16 cm (Oct 2026) -> 22 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "7500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-058.svg",
+      "/static/images/koi/tub/koi-059.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho bred by Aoki Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-07-27"
+  },
+  {
+    "koi_id": "KRL-26-059",
+    "title": "Tancho Goshiki 47cm \u2014 Dainichi",
+    "variety": "Tancho Goshiki",
+    "breeder": "Dainichi Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Nisai",
+    "length_cm": 47,
+    "growth_log": "43 cm (Oct 2026) -> 47 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "24000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-059.svg",
+      "/static/images/koi/tub/koi-060.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho Goshiki bred by Dainichi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-06-01"
+  },
+  {
+    "koi_id": "KRL-26-060",
+    "title": "Ki Utsuri 68cm \u2014 Aoki",
+    "variety": "Ki Utsuri",
+    "breeder": "Aoki Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Sansai",
+    "length_cm": 68,
+    "growth_log": "60 cm (Oct 2026) -> 68 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "Inquire",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-060.svg",
+      "/static/images/koi/tub/koi-061.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ki Utsuri bred by Aoki Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-05-25"
+  },
+  {
+    "koi_id": "KRL-26-061",
+    "title": "Hi Utsuri 21cm \u2014 Torazo",
+    "variety": "Hi Utsuri",
+    "breeder": "Torazo Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 21,
+    "growth_log": "16 cm (Oct 2026) -> 21 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "7500",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-061.svg",
+      "/static/images/koi/tub/koi-062.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Hi Utsuri bred by Torazo Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-05-01"
+  },
+  {
+    "koi_id": "KRL-26-062",
+    "title": "Shiro Utsuri 21cm \u2014 Shinoda",
+    "variety": "Shiro Utsuri",
+    "breeder": "Shinoda Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 21,
+    "growth_log": "16 cm (Oct 2026) -> 21 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "7500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-062.svg",
+      "/static/images/koi/tub/koi-063.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Shiro Utsuri bred by Shinoda Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-06-22"
+  },
+  {
+    "koi_id": "KRL-26-063",
+    "title": "Yamabuki Ogon 32cm \u2014 Momotaro",
+    "variety": "Yamabuki Ogon",
+    "breeder": "Momotaro Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 32,
+    "growth_log": "25 cm (Oct 2026) -> 32 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "7500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-063.svg",
+      "/static/images/koi/tub/koi-064.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Yamabuki Ogon bred by Momotaro Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-02-25"
+  },
+  {
+    "koi_id": "KRL-26-064",
+    "title": "Platinum Ogon 61cm \u2014 Aoki",
+    "variety": "Platinum Ogon",
+    "breeder": "Aoki Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Sansai",
+    "length_cm": 61,
+    "growth_log": "55 cm (Oct 2026) -> 61 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "85000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-064.svg",
+      "/static/images/koi/tub/koi-065.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Platinum Ogon bred by Aoki Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-07-04"
+  },
+  {
+    "koi_id": "KRL-26-065",
+    "title": "Ginrin Chagoi 72cm \u2014 Shinoda",
+    "variety": "Ginrin Chagoi",
+    "breeder": "Shinoda Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Sansai",
+    "length_cm": 72,
+    "growth_log": "65 cm (Oct 2026) -> 72 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "42000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-065.svg",
+      "/static/images/koi/tub/koi-066.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ginrin Chagoi bred by Shinoda Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-01-12"
+  },
+  {
+    "koi_id": "KRL-26-066",
+    "title": "Karashigoi 46cm \u2014 Otsuka",
+    "variety": "Karashigoi",
+    "breeder": "Otsuka Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 46,
+    "growth_log": "38 cm (Oct 2026) -> 46 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "24000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-066.svg",
+      "/static/images/koi/tub/koi-067.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Karashigoi bred by Otsuka Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-04-12"
+  },
+  {
+    "koi_id": "KRL-26-067",
+    "title": "Shusui 70cm \u2014 Konishi",
+    "variety": "Shusui",
+    "breeder": "Konishi Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Sansai",
+    "length_cm": 70,
+    "growth_log": "63 cm (Oct 2026) -> 70 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "115000",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-067.svg",
+      "/static/images/koi/tub/koi-068.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Shusui bred by Konishi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-12-27"
+  },
+  {
+    "koi_id": "KRL-26-068",
+    "title": "Asagi 56cm \u2014 Omosako",
+    "variety": "Asagi",
+    "breeder": "Omosako Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Sansai",
+    "length_cm": 56,
+    "growth_log": "49 cm (Oct 2026) -> 56 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "115000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-068.svg",
+      "/static/images/koi/tub/koi-069.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Asagi bred by Omosako Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-11-06"
+  },
+  {
+    "koi_id": "KRL-26-069",
+    "title": "Kujaku 49cm \u2014 Torazo",
+    "variety": "Kujaku",
+    "breeder": "Torazo Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 49,
+    "growth_log": "43 cm (Oct 2026) -> 49 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "Inquire",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-069.svg",
+      "/static/images/koi/tub/koi-070.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kujaku bred by Torazo Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-26"
+  },
+  {
+    "koi_id": "KRL-26-070",
+    "title": "Goromo 39cm \u2014 Konishi",
+    "variety": "Goromo",
+    "breeder": "Konishi Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Nisai",
+    "length_cm": 39,
+    "growth_log": "35 cm (Oct 2026) -> 39 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "19500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-070.svg",
+      "/static/images/koi/tub/koi-071.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Goromo bred by Konishi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-05-01"
+  },
+  {
+    "koi_id": "KRL-26-071",
+    "title": "Ochiba Shigure 33cm \u2014 Momotaro",
+    "variety": "Ochiba Shigure",
+    "breeder": "Momotaro Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 33,
+    "growth_log": "25 cm (Oct 2026) -> 33 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "6500",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-071.svg",
+      "/static/images/koi/tub/koi-072.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ochiba Shigure bred by Momotaro Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-04-24"
+  },
+  {
+    "koi_id": "KRL-26-072",
+    "title": "Kumonryu 41cm \u2014 Otsuka",
+    "variety": "Kumonryu",
+    "breeder": "Otsuka Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 41,
+    "growth_log": "37 cm (Oct 2026) -> 41 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "38000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-072.svg",
+      "/static/images/koi/tub/koi-073.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kumonryu bred by Otsuka Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-07-18"
+  },
+  {
+    "koi_id": "KRL-26-073",
+    "title": "Kohaku 38cm \u2014 Isa",
+    "variety": "Kohaku",
+    "breeder": "Isa Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Nisai",
+    "length_cm": 38,
+    "growth_log": "34 cm (Oct 2026) -> 38 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "32000",
+    "status": "Quarantine",
+    "photos": [
+      "/static/images/koi/tub/koi-073.svg",
+      "/static/images/koi/tub/koi-074.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kohaku bred by Isa Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-08-15"
+  },
+  {
+    "koi_id": "KRL-26-074",
+    "title": "Showa 48cm \u2014 Konishi",
+    "variety": "Showa",
+    "breeder": "Konishi Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 48,
+    "growth_log": "43 cm (Oct 2026) -> 48 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "19500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-074.svg",
+      "/static/images/koi/tub/koi-075.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Showa bred by Konishi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-04-27"
+  },
+  {
+    "koi_id": "KRL-26-075",
+    "title": "Sanke 66cm \u2014 Torazo",
+    "variety": "Sanke",
+    "breeder": "Torazo Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Sansai",
+    "length_cm": 66,
+    "growth_log": "62 cm (Oct 2026) -> 66 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "54000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-075.svg",
+      "/static/images/koi/tub/koi-076.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Sanke bred by Torazo Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-03-23"
+  },
+  {
+    "koi_id": "KRL-26-076",
+    "title": "Tancho 40cm \u2014 Marusei",
+    "variety": "Tancho",
+    "breeder": "Marusei Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 40,
+    "growth_log": "32 cm (Oct 2026) -> 40 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "24000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-076.svg",
+      "/static/images/koi/tub/koi-077.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho bred by Marusei Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-07-01"
+  },
+  {
+    "koi_id": "KRL-26-077",
+    "title": "Tancho Goshiki 25cm \u2014 Torazo",
+    "variety": "Tancho Goshiki",
+    "breeder": "Torazo Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 25,
+    "growth_log": "20 cm (Oct 2026) -> 25 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "12500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-077.svg",
+      "/static/images/koi/tub/koi-078.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho Goshiki bred by Torazo Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-06-23"
+  },
+  {
+    "koi_id": "KRL-26-078",
+    "title": "Ki Utsuri 21cm \u2014 Isa",
+    "variety": "Ki Utsuri",
+    "breeder": "Isa Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 21,
+    "growth_log": "16 cm (Oct 2026) -> 21 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "14500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-078.svg",
+      "/static/images/koi/tub/koi-079.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ki Utsuri bred by Isa Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-10-23"
+  },
+  {
+    "koi_id": "KRL-26-079",
+    "title": "Hi Utsuri 33cm \u2014 Dainichi",
+    "variety": "Hi Utsuri",
+    "breeder": "Dainichi Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 33,
+    "growth_log": "24 cm (Oct 2026) -> 33 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "9500",
+    "status": "Sold",
+    "photos": [
+      "/static/images/koi/tub/koi-079.svg",
+      "/static/images/koi/tub/koi-080.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Hi Utsuri bred by Dainichi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-12-16"
+  },
+  {
+    "koi_id": "KRL-26-080",
+    "title": "Shiro Utsuri 65cm \u2014 Konishi",
+    "variety": "Shiro Utsuri",
+    "breeder": "Konishi Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Yonsai+",
+    "length_cm": 65,
+    "growth_log": "57 cm (Oct 2026) -> 65 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "54000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-080.svg",
+      "/static/images/koi/tub/koi-081.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Shiro Utsuri bred by Konishi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-16"
+  },
+  {
+    "koi_id": "KRL-26-081",
+    "title": "Yamabuki Ogon 25cm \u2014 Marudoh",
+    "variety": "Yamabuki Ogon",
+    "breeder": "Marudoh Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 25,
+    "growth_log": "20 cm (Oct 2026) -> 25 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "8500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-081.svg",
+      "/static/images/koi/tub/koi-082.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Yamabuki Ogon bred by Marudoh Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-11"
+  },
+  {
+    "koi_id": "KRL-26-082",
+    "title": "Platinum Ogon 23cm \u2014 Shinoda",
+    "variety": "Platinum Ogon",
+    "breeder": "Shinoda Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 23,
+    "growth_log": "16 cm (Oct 2026) -> 23 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "7500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-082.svg",
+      "/static/images/koi/tub/koi-083.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Platinum Ogon bred by Shinoda Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-03-11"
+  },
+  {
+    "koi_id": "KRL-26-083",
+    "title": "Ginrin Chagoi 28cm \u2014 Torazo",
+    "variety": "Ginrin Chagoi",
+    "breeder": "Torazo Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 28,
+    "growth_log": "21 cm (Oct 2026) -> 28 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "14500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-083.svg",
+      "/static/images/koi/tub/koi-084.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ginrin Chagoi bred by Torazo Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-13"
+  },
+  {
+    "koi_id": "KRL-26-084",
+    "title": "Karashigoi 33cm \u2014 Konishi",
+    "variety": "Karashigoi",
+    "breeder": "Konishi Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 33,
+    "growth_log": "29 cm (Oct 2026) -> 33 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "6500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-084.svg",
+      "/static/images/koi/tub/koi-085.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Karashigoi bred by Konishi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-08-28"
+  },
+  {
+    "koi_id": "KRL-26-085",
+    "title": "Shusui 24cm \u2014 Momotaro",
+    "variety": "Shusui",
+    "breeder": "Momotaro Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 24,
+    "growth_log": "16 cm (Oct 2026) -> 24 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "9500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-085.svg",
+      "/static/images/koi/tub/koi-086.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Shusui bred by Momotaro Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-08-15"
+  },
+  {
+    "koi_id": "KRL-26-086",
+    "title": "Asagi 33cm \u2014 Otsuka",
+    "variety": "Asagi",
+    "breeder": "Otsuka Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 33,
+    "growth_log": "24 cm (Oct 2026) -> 33 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "9500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-086.svg",
+      "/static/images/koi/tub/koi-087.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Asagi bred by Otsuka Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-02-26"
+  },
+  {
+    "koi_id": "KRL-26-087",
+    "title": "Kujaku 31cm \u2014 Otsuka",
+    "variety": "Kujaku",
+    "breeder": "Otsuka Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 31,
+    "growth_log": "26 cm (Oct 2026) -> 31 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "12500",
+    "status": "Quarantine",
+    "photos": [
+      "/static/images/koi/tub/koi-087.svg",
+      "/static/images/koi/tub/koi-088.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kujaku bred by Otsuka Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-11-26"
+  },
+  {
+    "koi_id": "KRL-26-088",
+    "title": "Goromo 29cm \u2014 Omosako",
+    "variety": "Goromo",
+    "breeder": "Omosako Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 29,
+    "growth_log": "20 cm (Oct 2026) -> 29 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "6500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-088.svg",
+      "/static/images/koi/tub/koi-089.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Goromo bred by Omosako Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-08-24"
+  },
+  {
+    "koi_id": "KRL-26-089",
+    "title": "Ochiba Shigure 45cm \u2014 Marudoh",
+    "variety": "Ochiba Shigure",
+    "breeder": "Marudoh Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Nisai",
+    "length_cm": 45,
+    "growth_log": "39 cm (Oct 2026) -> 45 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "Inquire",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-089.svg",
+      "/static/images/koi/tub/koi-090.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ochiba Shigure bred by Marudoh Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-04-21"
+  },
+  {
+    "koi_id": "KRL-26-090",
+    "title": "Kumonryu 50cm \u2014 Marudoh",
+    "variety": "Kumonryu",
+    "breeder": "Marudoh Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 50,
+    "growth_log": "43 cm (Oct 2026) -> 50 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "38000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-090.svg",
+      "/static/images/koi/tub/koi-091.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kumonryu bred by Marudoh Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-11-19"
+  },
+  {
+    "koi_id": "KRL-26-091",
+    "title": "Kohaku 44cm \u2014 Marudoh",
+    "variety": "Kohaku",
+    "breeder": "Marudoh Koi Farm",
+    "import_batch": "Hiroshima Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 44,
+    "growth_log": "40 cm (Oct 2026) -> 44 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "38000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-091.svg",
+      "/static/images/koi/tub/koi-092.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Kohaku bred by Marudoh Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-02-22"
+  },
+  {
+    "koi_id": "KRL-26-092",
+    "title": "Showa 29cm \u2014 Dainichi",
+    "variety": "Showa",
+    "breeder": "Dainichi Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Tosai",
+    "length_cm": 29,
+    "growth_log": "25 cm (Oct 2026) -> 29 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "11000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-092.svg",
+      "/static/images/koi/tub/koi-093.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Showa bred by Dainichi Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-04-20"
+  },
+  {
+    "koi_id": "KRL-26-093",
+    "title": "Sanke 41cm \u2014 Momotaro",
+    "variety": "Sanke",
+    "breeder": "Momotaro Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Nisai",
+    "length_cm": 41,
+    "growth_log": "32 cm (Oct 2026) -> 41 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "28500",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-093.svg",
+      "/static/images/koi/tub/koi-094.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Sanke bred by Momotaro Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-01-09"
+  },
+  {
+    "koi_id": "KRL-26-094",
+    "title": "Tancho 39cm \u2014 Momotaro",
+    "variety": "Tancho",
+    "breeder": "Momotaro Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Nisai",
+    "length_cm": 39,
+    "growth_log": "33 cm (Oct 2026) -> 39 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "19500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-094.svg",
+      "/static/images/koi/tub/koi-095.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho bred by Momotaro Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-04-07"
+  },
+  {
+    "koi_id": "KRL-26-095",
+    "title": "Tancho Goshiki 62cm \u2014 Isa",
+    "variety": "Tancho Goshiki",
+    "breeder": "Isa Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Yonsai+",
+    "length_cm": 62,
+    "growth_log": "55 cm (Oct 2026) -> 62 cm (Feb 2027)",
+    "sex": "Male",
+    "price": "85000",
+    "status": "Reserved",
+    "photos": [
+      "/static/images/koi/tub/koi-095.svg",
+      "/static/images/koi/tub/koi-096.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Tancho Goshiki bred by Isa Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-10-23"
+  },
+  {
+    "koi_id": "KRL-26-096",
+    "title": "Ki Utsuri 29cm \u2014 Sakai",
+    "variety": "Ki Utsuri",
+    "breeder": "Sakai Fish Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 29,
+    "growth_log": "24 cm (Oct 2026) -> 29 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "14500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-096.svg",
+      "/static/images/koi/tub/koi-097.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Ki Utsuri bred by Sakai Fish Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-03-17"
+  },
+  {
+    "koi_id": "KRL-26-097",
+    "title": "Hi Utsuri 44cm \u2014 Marudoh",
+    "variety": "Hi Utsuri",
+    "breeder": "Marudoh Koi Farm",
+    "import_batch": "Niigata Winter 2026",
+    "age_class": "Nisai",
+    "length_cm": 44,
+    "growth_log": "39 cm (Oct 2026) -> 44 cm (Feb 2027)",
+    "sex": "Female",
+    "price": "32000",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-097.svg",
+      "/static/images/koi/tub/koi-098.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Hi Utsuri bred by Marudoh Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-10-20"
+  },
+  {
+    "koi_id": "KRL-26-098",
+    "title": "Shiro Utsuri 25cm \u2014 Shinoda",
+    "variety": "Shiro Utsuri",
+    "breeder": "Shinoda Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 25,
+    "growth_log": "20 cm (Oct 2026) -> 25 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "12500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-098.svg",
+      "/static/images/koi/tub/koi-099.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Shiro Utsuri bred by Shinoda Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-02-05"
+  },
+  {
+    "koi_id": "KRL-26-099",
+    "title": "Yamabuki Ogon 29cm \u2014 Otsuka",
+    "variety": "Yamabuki Ogon",
+    "breeder": "Otsuka Koi Farm",
+    "import_batch": "Okayama Selection 2026",
+    "age_class": "Tosai",
+    "length_cm": 29,
+    "growth_log": "21 cm (Oct 2026) -> 29 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "12500",
+    "status": "Available",
+    "photos": [
+      "/static/images/koi/tub/koi-099.svg",
+      "/static/images/koi/tub/koi-100.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Yamabuki Ogon bred by Otsuka Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-07-27"
+  },
+  {
+    "koi_id": "KRL-26-100",
+    "title": "Platinum Ogon 27cm \u2014 Marusei",
+    "variety": "Platinum Ogon",
+    "breeder": "Marusei Koi Farm",
+    "import_batch": "Niigata Autumn 2026",
+    "age_class": "Tosai",
+    "length_cm": 27,
+    "growth_log": "22 cm (Oct 2026) -> 27 cm (Feb 2027)",
+    "sex": "Unknown",
+    "price": "9500",
+    "status": "Sold",
+    "photos": [
+      "/static/images/koi/tub/koi-100.svg",
+      "/static/images/koi/tub/koi-001.svg"
+    ],
+    "video_url": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "notes": "Photographed in inspection tub. Platinum Ogon bred by Marusei Koi Farm. Clean body conformation and healthy finnage.",
+    "last_updated": "2027-09-08"
+  }
+]

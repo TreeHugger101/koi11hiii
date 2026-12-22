@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560">
+  <defs>
+    <radialGradient id="tub51" cx="48%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#2268df"/>
+      <stop offset="65%" stop-color="#1550b8"/>
+      <stop offset="100%" stop-color="#0d3b8e"/>
+    </radialGradient>
+    <filter id="koiShadow51" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="6" dy="10" stdDeviation="8" flood-color="#051c47" flood-opacity="0.52"/>
+    </filter>
+  </defs>
+  <!-- Royal Blue Inspection Tub -->
+  <rect width="420" height="560" fill="url(#tub51)"/>
+  <!-- Molded tub floor rings -->
+  <circle cx="210" cy="280" r="195" fill="none" stroke="#3b82f6" stroke-opacity="0.22" stroke-width="10"/>
+  <circle cx="210" cy="280" r="135" fill="none" stroke="#0b3175" stroke-opacity="0.22" stroke-width="8"/>
+  <circle cx="210" cy="280" r="132" fill="none" stroke="#60a5fa" stroke-opacity="0.16" stroke-width="3"/>
+  <!-- Water surface shimmer -->
+  <ellipse cx="145" cy="110" rx="95" ry="38" transform="rotate(-18 145 110)" fill="#ffffff" fill-opacity="0.06"/>
+
+  <g filter="url(#koiShadow51)" transform="translate(210,285) rotate(-0.1) scale(0.98,1.04)">
+    <!-- Pectoral fins -->
+    <ellipse cx="-50" cy="52" rx="34" ry="18" transform="rotate(28 -50 52)" fill="#f8fafc" fill-opacity="0.82"/>
+    <ellipse cx="50" cy="52" rx="34" ry="18" transform="rotate(-28 50 52)" fill="#f8fafc" fill-opacity="0.82"/>
+    <!-- Pelvic fins -->
+    <ellipse cx="-32" cy="-18" rx="20" ry="11" transform="rotate(22 -32 -18)" fill="#f8fafc" fill-opacity="0.76"/>
+    <ellipse cx="32" cy="-18" rx="20" ry="11" transform="rotate(-22 32 -18)" fill="#f8fafc" fill-opacity="0.76"/>
+    <!-- Tail fin (at top) -->
+    <path d="M 0,-118 Q -38,-178 -22,-204 Q 0,-176 22,-204 Q 38,-178 0,-118 Z" fill="#f8fafc" fill-opacity="0.82"/>
+    <!-- Body (head facing down) -->
+    <path d="M 0,138 C -42,134 -52,65 -42,0 C -32,-68 -14,-114 0,-130 C 14,-114 32,-68 42,0 C 52,65 42,134 0,138 Z" fill="#f8fafc"/>
+    <clipPath id="bodyClip51">
+      <path d="M 0,138 C -42,134 -52,65 -42,0 C -32,-68 -14,-114 0,-130 C 14,-114 32,-68 42,0 C 52,65 42,134 0,138 Z"/>
+    </clipPath>
+    <g clip-path="url(#bodyClip51)">
+      <ellipse cx="-30.8" cy="-33.7" rx="30.3" ry="22.9" transform="rotate(-14.3 -30.8 -33.7)" fill="#94a3b8" fill-opacity="0.92"/>
+      <ellipse cx="13.1" cy="-54.9" rx="16.4" ry="23.3" transform="rotate(11.1 13.1 -54.9)" fill="#94a3b8" fill-opacity="0.92"/>
+      <ellipse cx="21.7" cy="-57.5" rx="35.2" ry="32.3" transform="rotate(30.9 21.7 -57.5)" fill="#ea580c" fill-opacity="0.92"/>
+      <ellipse cx="-8.6" cy="-57.4" rx="35.2" ry="30.8" transform="rotate(16.8 -8.6 -57.4)" fill="#ea580c" fill-opacity="0.92"/>
+      <ellipse cx="-0.6" cy="-74.5" rx="26.2" ry="37.5" transform="rotate(-7.8 -0.6 -74.5)" fill="#94a3b8" fill-opacity="0.92"/>
+      <ellipse cx="14.1" cy="75.3" rx="17.5" ry="29.5" transform="rotate(23.3 14.1 75.3)" fill="#ea580c" fill-opacity="0.92"/>
+      <circle cx="-16.3" cy="-95" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-7.5" cy="-95" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="4.6" cy="-95" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="16.9" cy="-95" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-17.2" cy="-79" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-7.1" cy="-79" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="4.6" cy="-79" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="17.8" cy="-79" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-18.7" cy="-63" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-7.2" cy="-63" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="6.2" cy="-63" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="19.8" cy="-63" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-16.3" cy="-47" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-7.7" cy="-47" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="7.2" cy="-47" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="18.1" cy="-47" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-16.9" cy="-31" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-4.9" cy="-31" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="5.1" cy="-31" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="19.9" cy="-31" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-16.4" cy="-15" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-4.1" cy="-15" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="7.9" cy="-15" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="18.8" cy="-15" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-17.8" cy="1" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-5.2" cy="1" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="5.2" cy="1" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="19.9" cy="1" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-18.8" cy="17" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-5.1" cy="17" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="4.4" cy="17" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="16.8" cy="17" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-17.4" cy="33" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-8.0" cy="33" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="5.0" cy="33" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="19.1" cy="33" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-18.4" cy="49" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-7.5" cy="49" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="5.3" cy="49" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="19.1" cy="49" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-16.5" cy="65" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="-7.0" cy="65" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="6.2" cy="65" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+<circle cx="17.5" cy="65" r="2.2" fill="#ffffff" fill-opacity="0.38"/>
+    </g>
+    <!-- Dorsal fin ridge -->
+    <path d="M 0,-75 Q -4,-20 0,38" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"/>
+    <!-- Barbels -->
+    <path d="M -12,134 Q -20,145 -26,144" fill="none" stroke="#f8fafc" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 12,134 Q 20,145 26,144" fill="none" stroke="#f8fafc" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Eyes -->
+    <circle cx="-22" cy="108" r="4.5" fill="#0f172a"/>
+    <circle cx="22" cy="108" r="4.5" fill="#0f172a"/>
+    <circle cx="-23" cy="109" r="1.5" fill="#ffffff"/>
+    <circle cx="21" cy="109" r="1.5" fill="#ffffff"/>
+  </g>
+</svg>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koi Details — KRL Aqua</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./static/css/styles.css" />
+  <style>
+    @font-face {
+      font-family: "Japan Ramen";
+      src: url("./static/fonts/JAPAN%20RAMEN.otf") format("opentype");
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <img src="./static/images/krl-aqua-logo.png" alt="KRL Aqua Logo" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-title">KRL Aqua</span>
+          <span class="brand-sub">日本直輸入・銘鯉図鑑</span>
+        </span>
+      </a>
+      <nav class="header-nav">
+        <a href="./index.html" class="nav-link">Catalog</a>
+        <button id="openWishlistBtn" type="button" class="wishlist-nav-btn">
+          <span aria-hidden="true">&#128722;</span>
+          <span>Cart</span>
+          <span id="wishlistCount" class="wishlist-count-pill">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container" id="detailRoot">
+      <div class="empty-state" style="margin: 3rem 0;">Loading Koi details...</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>KRL Aqua</strong> — 錦鯉図鑑 &bull; Imported Japanese Nishikigoi</div>
+      <div><a href="mailto:sales@krlaqua.com" style="text-decoration: underline;">sales@krlaqua.com</a></div>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div id="wishlistBackdrop" class="wishlist-backdrop"></div>
+  <aside id="wishlistDrawer" class="wishlist-drawer" aria-label="Koi Cart">
+    <div class="wishlist-header">
+      <h3>Your Koi Cart (お買い物かご)</h3>
+      <button id="closeWishlistBtn" type="button" class="btn btn-outline" style="padding: 0.35rem 0.65rem;">Close</button>
+    </div>
+    <div id="wishlistItemsContainer" class="wishlist-items"></div>
+    <div class="wishlist-footer">
+      <div id="cartSummaryBox" class="cart-summary" style="display: none;">
+        <div class="cart-summary-row"><span>Selected Koi</span><strong id="cartItemCountText">0</strong></div>
+        <div class="cart-summary-row cart-summary-total"><span>Estimated Total</span><strong id="cartTotalText">₹0</strong></div>
+      </div>
+      <a id="wishlistWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sage">Contact KRL Aqua on WhatsApp</a>
+      <a id="wishlistEmailBtn" href="#" class="btn btn-outline">Email Cart to KRL Aqua</a>
+      <button id="clearWishlistBtn" type="button" class="btn btn-outline" style="font-size: 0.78rem; opacity: 0.8;">Clear Cart</button>
+    </div>
+  </aside>
+
+  <div id="photoLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged Koi photo">
+    <img id="lightboxImg" src="" alt="Enlarged Koi" />
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./static/js/data.js"></script>
+  <script src="./static/js/wishlist.js"></script>
+  <script src="./static/js/static-detail.js"></script>
+</body>
+</html>

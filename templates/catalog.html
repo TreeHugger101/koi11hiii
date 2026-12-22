@@ -1,0 +1,276 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero-section">
+  <!-- Drifting Sakura Petals -->
+  <div class="sakura-petals" aria-hidden="true">
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+  </div>
+
+  <!-- Top-Right Sakura Branch SVG -->
+  <svg class="sakura-corner" viewBox="0 0 280 220" fill="none" aria-hidden="true">
+    <path d="M270,8 C205,45 150,70 85,130 M180,55 C152,34 130,22 100,16 M135,92 C110,112 75,122 42,118 M220,30 C205,58 196,82 198,108" stroke="#6f5a4b" stroke-width="2.2" stroke-linecap="round"/>
+    <g fill="#f4c7ce" stroke="#d58793" stroke-width="0.8">
+      <circle cx="182" cy="48" r="10"/><circle cx="195" cy="54" r="9"/><circle cx="176" cy="61" r="8"/><circle cx="190" cy="40" r="8"/>
+      <circle cx="102" cy="18" r="9"/><circle cx="89" cy="23" r="8"/><circle cx="98" cy="30" r="7"/>
+      <circle cx="84" cy="126" r="11"/><circle cx="98" cy="133" r="9"/><circle cx="74" cy="135" r="8"/>
+      <circle cx="48" cy="116" r="9"/><circle cx="36" cy="122" r="8"/>
+      <circle cx="198" cy="104" r="9"/><circle cx="209" cy="110" r="8"/><circle cx="191" cy="114" r="7"/>
+      <circle cx="236" cy="26" r="9"/><circle cx="248" cy="32" r="8"/>
+    </g>
+    <g fill="#b83a2d" opacity="0.72">
+      <circle cx="184" cy="52" r="2.3"/><circle cx="96" cy="24" r="2.1"/><circle cx="86" cy="130" r="2.4"/><circle cx="42" cy="119" r="2"/><circle cx="199" cy="109" r="2.1"/><circle cx="242" cy="29" r="2"/>
+    </g>
+  </svg>
+
+  <!-- Bottom-Left Sakura Accent SVG -->
+  <svg class="sakura-corner-left" viewBox="0 0 220 180" fill="none" aria-hidden="true">
+    <path d="M-10,170 C40,135 85,112 135,70 M55,126 C75,142 102,148 128,144 M88,104 C82,80 86,58 98,40" stroke="#6f5a4b" stroke-width="2" stroke-linecap="round"/>
+    <g fill="#f4c7ce" stroke="#d58793" stroke-width="0.8">
+      <circle cx="132" cy="70" r="10"/><circle cx="144" cy="76" r="8"/><circle cx="125" cy="80" r="8"/>
+      <circle cx="122" cy="144" r="9"/><circle cx="134" cy="149" r="8"/>
+      <circle cx="96" cy="44" r="9"/><circle cx="107" cy="49" r="8"/>
+      <circle cx="45" cy="132" r="9"/><circle cx="56" cy="139" r="8"/>
+    </g>
+    <g fill="#b83a2d" opacity="0.68">
+      <circle cx="134" cy="75" r="2.2"/><circle cx="128" cy="146" r="2"/><circle cx="101" cy="47" r="2"/><circle cx="50" cy="135" r="2"/>
+    </g>
+  </svg>
+
+  <div class="container hero-frame">
+    <div class="hero-content">
+      <div class="hero-eyebrow">新潟県産 &bull; NIIGATA &amp; HIROSHIMA IMPORTS</div>
+      <h1 class="hero-title">Living Jewels of Japan</h1>
+      <p class="hero-subtitle">
+        {{ cfg.seller_tagline }}.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+        <a href="#catalog" class="btn btn-primary">Explore Collection</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-value">{{ available_count }}</span>
+          <span class="stat-label">Available Now</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">{{ breeders|length }}</span>
+          <span class="stat-label">Master Breeders</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value">{{ total_count }}</span>
+          <span class="stat-label">Catalogued Koi</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-painting-card">
+        <img
+          src="/static/images/hero-koi-watercolor.jpg"
+          alt="Antique Japanese watercolor painting of Koi carp swimming among lily pads"
+        />
+        <span class="tategaki-badge" aria-hidden="true">日本直輸入錦鯉</span>
+        <span class="hero-hanko-stamp" aria-hidden="true">特選</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="catalog" class="catalog-section">
+  <div class="container">
+    {% if sync_error %}
+    <div class="setup-card" style="border-left: 4px solid var(--vermilion); margin-bottom: 1.5rem;">
+      <strong>Sheet Sync Notice:</strong> {{ sync_error }} (Showing fallback data.)
+    </div>
+    {% endif %}
+
+    <div class="section-heading">
+      <div class="section-title-wrap">
+        <span class="jp-sub">銘鯉一覧 &bull; INDIVIDUAL SPECIMENS</span>
+        <h2>Imported Koi Catalog</h2>
+      </div>
+      <div class="results-meta">
+        Showing <strong id="resultsCount">{{ koi_list|length }}</strong> of <strong id="totalVisibleCount">{{ total_visible_count }}</strong> Koi
+      </div>
+    </div>
+
+    <div class="filter-panel">
+      <div class="filter-grid">
+        <div class="filter-field">
+          <label for="filterSearch">Search ID, Breeder, or Notes</label>
+          <input id="filterSearch" class="filter-input" type="search" placeholder="e.g. KOI-26-001, Sakai, Maruten..." />
+        </div>
+        <div class="filter-field">
+          <label for="filterVariety">Variety (品種)</label>
+          <select id="filterVariety" class="filter-select">
+            <option value="">All Varieties</option>
+            {% for v in varieties %}
+            <option value="{{ v }}">{{ v }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="filterBreeder">Breeder (生産者)</label>
+          <select id="filterBreeder" class="filter-select">
+            <option value="">All Breeders</option>
+            {% for b in breeders %}
+            <option value="{{ b }}">{{ b }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="filterSizeRange">Size (体長)</label>
+          <select id="filterSizeRange" class="filter-select">
+            <option value="">All Sizes</option>
+            <option value="0-35">Under 35 cm</option>
+            <option value="35-50">35 – 50 cm</option>
+            <option value="50-999">50+ cm (Jumbo)</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="filterPriceRange">Price ({{ cfg.currency }})</label>
+          <select id="filterPriceRange" class="filter-select">
+            <option value="">All Prices</option>
+            <option value="0-15000">Under {{ cfg.currency }}15,000</option>
+            <option value="15000-35000">{{ cfg.currency }}15,000 – {{ cfg.currency }}35,000</option>
+            <option value="35000-9999999">{{ cfg.currency }}35,000+</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="filterSort">Sort By</label>
+          <select id="filterSort" class="filter-select">
+            <option value="newest">Recently Updated</option>
+            <option value="size_desc">Largest First (cm)</option>
+            <option value="size_asc">Smallest First (cm)</option>
+            <option value="id">Koi ID</option>
+          </select>
+        </div>
+        <div>
+          <button id="clearFiltersBtn" type="button" class="btn btn-outline">Reset</button>
+        </div>
+      </div>
+
+      <div class="filter-footer">
+        <label class="toggle-label">
+          <input id="toggleShowSold" type="checkbox" />
+          Include Sold Koi (完売を表示)
+        </label>
+        <span style="font-size: 0.8rem; color: var(--sumi-light);">
+          Tip: Click any Koi to view full gallery, swimming video, and growth log.
+        </span>
+      </div>
+    </div>
+
+    <div id="koiGrid" class="koi-grid">
+      {% set jp_map = {
+        'Kohaku': '紅白 • KOHAKU',
+        'Showa': '昭和三色 • SHOWA',
+        'Sanke': '大正三色 • SANKE',
+        'Tancho': '丹頂 • TANCHO',
+        'Karashigoi': '芥子鯉 • KARASHIGOI',
+        'Shusui': '秋翠 • SHUSUI',
+        'Ogon': '黄金 • OGON',
+        'Utsurimono': '写り物 • UTSURIMONO'
+      } %}
+      {% for koi in koi_list %}
+      {% set total_slides = koi.photos|length %}
+      <article class="koi-card">
+        <div class="koi-card-media">
+          <div class="koi-carousel" data-carousel>
+            {% for photo in koi.photos %}
+            <div class="koi-slide">
+              <a href="/koi/{{ koi.koi_id }}">
+                <img src="{{ photo }}" alt="{{ koi.title }} photo {{ loop.index }}" loading="lazy" decoding="async" />
+              </a>
+            </div>
+            {% endfor %}
+          </div>
+
+          {% if total_slides > 1 %}
+          <button type="button" class="carousel-arrow carousel-prev" data-carousel-prev aria-label="Previous photo">&#8249;</button>
+          <button type="button" class="carousel-arrow carousel-next" data-carousel-next aria-label="Next photo">&#8250;</button>
+          <div class="carousel-dots" aria-hidden="true">
+            {% for _ in koi.photos %}
+            <button type="button" class="carousel-dot {% if loop.first %}active{% endif %}" data-carousel-dot="{{ loop.index0 }}"></button>
+            {% endfor %}
+          </div>
+          {% endif %}
+
+          <span class="status-badge status-{{ koi.status|lower }}">{{ koi.status }}</span>
+          <span class="koi-id-tag">{{ koi.koi_id }}</span>
+        </div>
+        <div class="koi-card-body">
+          <div class="koi-variety-jp">{{ jp_map.get(koi.variety, koi.variety|upper) }}</div>
+          <h3 class="koi-card-title">
+            <a href="/koi/{{ koi.koi_id }}">{{ koi.title }}</a>
+          </h3>
+          <div class="koi-breeder">{{ koi.breeder }}</div>
+
+          <div class="koi-specs-row">
+            <div class="spec-cell">
+              <span class="spec-label">Length</span>
+              <span class="spec-val">{{ koi.formatted_length }}</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Age</span>
+              <span class="spec-val">{{ koi.age_class or "—" }}</span>
+            </div>
+            <div class="spec-cell">
+              <span class="spec-label">Sex</span>
+              <span class="spec-val">{{ koi.sex }}</span>
+            </div>
+          </div>
+
+          <div class="koi-card-footer">
+            <span class="koi-price">{{ koi.formatted_price(cfg.currency) }}</span>
+            <div style="display: flex; gap: 0.45rem; align-items: center;">
+              <button
+                type="button"
+                class="btn-wishlist-card"
+                data-wishlist-btn
+                data-koi-id="{{ koi.koi_id }}"
+                data-koi-title="{{ koi.title }}"
+                data-koi-length="{{ koi.formatted_length }}"
+                data-koi-price="{{ koi.formatted_price(cfg.currency) }}"
+                data-koi-photo="{{ koi.primary_photo }}"
+              >
+                <span>+</span>
+                <span data-wishlist-label>Add to Cart</span>
+              </button>
+              <a href="/koi/{{ koi.koi_id }}" class="btn btn-outline" style="padding: 0.48rem 0.8rem;">View</a>
+            </div>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+
+    <nav id="paginationBar" class="pagination-bar" aria-label="Catalog pages" {% if total_pages <= 1 %}style="display: none;"{% endif %}>
+      <button type="button" class="page-btn" data-page="{{ current_page - 1 }}" {% if current_page <= 1 %}disabled{% endif %}>
+        &laquo; Prev
+      </button>
+      {% for p in range(1, total_pages + 1) %}
+      <button type="button" class="page-btn {% if p == current_page %}active{% endif %}" data-page="{{ p }}">
+        {{ p }}
+      </button>
+      {% endfor %}
+      <button type="button" class="page-btn" data-page="{{ current_page + 1 }}" {% if current_page >= total_pages %}disabled{% endif %}>
+        Next &raquo;
+      </button>
+    </nav>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/catalog.js"></script>
+{% endblock %}

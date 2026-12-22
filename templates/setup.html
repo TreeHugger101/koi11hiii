@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block title %}Seller Spreadsheet Setup — {{ cfg.seller_name }}{% endblock %}
+
+{% block content %}
+<div class="container" style="padding: 2.5rem 0 4rem; max-width: 920px;">
+  <div class="section-title-wrap" style="margin-bottom: 1.5rem;">
+    <span class="jp-sub">管理ガイド &bull; NO-CODE DATA ENTRY</span>
+    <h1 style="font-family: var(--font-serif); font-size: 2.3rem; margin: 0.25rem 0 0;">
+      Seller Spreadsheet &amp; Update Guide
+    </h1>
+  </div>
+
+  <div class="setup-card">
+    <h2>Current Connection</h2>
+    <p style="margin-top: 0;">
+      Active Data Source: <strong>{{ cfg.data_source }}</strong>
+    </p>
+    {% if sync_error %}
+    <p style="color: var(--vermilion);"><strong>Last Sync Error:</strong> {{ sync_error }}</p>
+    {% endif %}
+    <p style="color: var(--sumi-muted); margin-bottom: 0;">
+      Whenever you add a new Koi row, upload new photos, or update <code>Length (cm)</code> months later, click <strong>Sync Sheet</strong> in the top bar (or wait 60 seconds for automatic refresh).
+    </p>
+  </div>
+
+  <div class="setup-card">
+    <h3>Option 1: Google Sheets (Free &amp; Familiar)</h3>
+    <ol style="padding-left: 1.25rem; color: var(--sumi-muted);">
+      <li>Create a Google Sheet with the columns listed below (one row per individual Koi).</li>
+      <li>Go to <strong>File &rarr; Share &rarr; Publish to web</strong>, choose your sheet tab, and select <strong>Comma-separated values (.csv)</strong>.</li>
+      <li>Copy the generated CSV URL into <code>.env</code>:</li>
+    </ol>
+    <pre class="code-block">DATA_SOURCE=google_sheets
+GOOGLE_SHEET_CSV_URL=https://docs.google.com/spreadsheets/d/e/.../pub?output=csv</pre>
+  </div>
+
+  <div class="setup-card">
+    <h3>Option 2: Airtable (Spreadsheet + Drag-and-Drop Photos)</h3>
+    <ol style="padding-left: 1.25rem; color: var(--sumi-muted);">
+      <li>Create an Airtable Base with a table named <strong>Koi Catalog</strong> and make <code>Photos</code> an <strong>Attachment</strong> column.</li>
+      <li>Drag and drop Koi photos directly into each row—no image URLs needed.</li>
+      <li>Add your Airtable Personal Access Token and Base ID to <code>.env</code>:</li>
+    </ol>
+    <pre class="code-block">DATA_SOURCE=airtable
+AIRTABLE_API_KEY=patXXXXXXXXXXXXXX
+AIRTABLE_BASE_ID=appXXXXXXXXXXXXXX
+AIRTABLE_TABLE_NAME=Koi Catalog</pre>
+  </div>
+
+  <div class="setup-card">
+    <h3>Required &amp; Optional Columns</h3>
+    <table class="specs-table">
+      <thead>
+        <tr>
+          <th>Column Header</th>
+          <th>Example Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><code>Koi ID</code></td><td>KOI-26-001 (permanent unique ID)</td></tr>
+        <tr><td><code>Title</code></td><td>Maruten Kohaku — Sakai Bloodline</td></tr>
+        <tr><td><code>Variety</code></td><td>Kohaku, Showa, Sanke, Tancho, Shusui, Ogon</td></tr>
+        <tr><td><code>Breeder</code></td><td>Sakai Fish Farm</td></tr>
+        <tr><td><code>Import Batch</code></td><td>Niigata Autumn 2026</td></tr>
+        <tr><td><code>Age Class</code></td><td>Tosai, Nisai, Sansai, Yonsai+</td></tr>
+        <tr><td><code>Length (cm)</code></td><td>48 (edit this anytime months later)</td></tr>
+        <tr><td><code>Growth Log</code></td><td>38 cm (Oct 2026) -&gt; 48 cm (Feb 2027)</td></tr>
+        <tr><td><code>Sex</code></td><td>Female, Male, Unknown</td></tr>
+        <tr><td><code>Price</code></td><td>1450 or Inquire</td></tr>
+        <tr><td><code>Status</code></td><td>Available, Reserved, Sold, Quarantine</td></tr>
+        <tr><td><code>Photos</code></td><td>Comma/newline-separated image URLs (or Airtable Attachments)</td></tr>
+        <tr><td><code>Video URL</code></td><td>YouTube or Vimeo URL</td></tr>
+        <tr><td><code>Last Updated</code></td><td>2027-02-14</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

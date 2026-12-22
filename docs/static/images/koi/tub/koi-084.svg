@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560">
+  <defs>
+    <radialGradient id="tub84" cx="48%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#2268df"/>
+      <stop offset="65%" stop-color="#1550b8"/>
+      <stop offset="100%" stop-color="#0d3b8e"/>
+    </radialGradient>
+    <filter id="koiShadow84" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="6" dy="10" stdDeviation="8" flood-color="#051c47" flood-opacity="0.52"/>
+    </filter>
+  </defs>
+  <!-- Royal Blue Inspection Tub -->
+  <rect width="420" height="560" fill="url(#tub84)"/>
+  <!-- Molded tub floor rings -->
+  <circle cx="210" cy="280" r="195" fill="none" stroke="#3b82f6" stroke-opacity="0.22" stroke-width="10"/>
+  <circle cx="210" cy="280" r="135" fill="none" stroke="#0b3175" stroke-opacity="0.22" stroke-width="8"/>
+  <circle cx="210" cy="280" r="132" fill="none" stroke="#60a5fa" stroke-opacity="0.16" stroke-width="3"/>
+  <!-- Water surface shimmer -->
+  <ellipse cx="145" cy="110" rx="95" ry="38" transform="rotate(-18 145 110)" fill="#ffffff" fill-opacity="0.06"/>
+
+  <g filter="url(#koiShadow84)" transform="translate(210,285) rotate(-2.9) scale(1.06,1.00)">
+    <!-- Pectoral fins -->
+    <ellipse cx="-50" cy="52" rx="34" ry="18" transform="rotate(28 -50 52)" fill="#fef08a" fill-opacity="0.82"/>
+    <ellipse cx="50" cy="52" rx="34" ry="18" transform="rotate(-28 50 52)" fill="#fef08a" fill-opacity="0.82"/>
+    <!-- Pelvic fins -->
+    <ellipse cx="-32" cy="-18" rx="20" ry="11" transform="rotate(22 -32 -18)" fill="#fef08a" fill-opacity="0.76"/>
+    <ellipse cx="32" cy="-18" rx="20" ry="11" transform="rotate(-22 32 -18)" fill="#fef08a" fill-opacity="0.76"/>
+    <!-- Tail fin (at top) -->
+    <path d="M 0,-118 Q -38,-178 -22,-204 Q 0,-176 22,-204 Q 38,-178 0,-118 Z" fill="#fef08a" fill-opacity="0.82"/>
+    <!-- Body (head facing down) -->
+    <path d="M 0,138 C -42,134 -52,65 -42,0 C -32,-68 -14,-114 0,-130 C 14,-114 32,-68 42,0 C 52,65 42,134 0,138 Z" fill="#eab308"/>
+    <clipPath id="bodyClip84">
+      <path d="M 0,138 C -42,134 -52,65 -42,0 C -32,-68 -14,-114 0,-130 C 14,-114 32,-68 42,0 C 52,65 42,134 0,138 Z"/>
+    </clipPath>
+    <g clip-path="url(#bodyClip84)">
+      <ellipse cx="0" cy="0" rx="28" ry="110" fill="#facc15" fill-opacity="0.35"/>
+      
+    </g>
+    <!-- Dorsal fin ridge -->
+    <path d="M 0,-75 Q -4,-20 0,38" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round"/>
+    <!-- Barbels -->
+    <path d="M -12,134 Q -20,145 -26,144" fill="none" stroke="#eab308" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 12,134 Q 20,145 26,144" fill="none" stroke="#eab308" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Eyes -->
+    <circle cx="-22" cy="108" r="4.5" fill="#0f172a"/>
+    <circle cx="22" cy="108" r="4.5" fill="#0f172a"/>
+    <circle cx="-23" cy="109" r="1.5" fill="#ffffff"/>
+    <circle cx="21" cy="109" r="1.5" fill="#ffffff"/>
+  </g>
+</svg>
